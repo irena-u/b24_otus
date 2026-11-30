@@ -20,4 +20,10 @@ return [
         ],
         'readonly' => false,
     ],
+    'dadata' => [
+        'value' => [
+            'token' => 'ad7dfdc9e6a6553d02a5ab7da93a3d92ad5cfa9b',
+            'secret' => '021d80eadc0b9258b15cc3ca7cdc38f44b2b1895',
+        ],
+    ],
 ];

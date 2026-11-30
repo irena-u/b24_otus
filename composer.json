@@ -4,7 +4,8 @@
         "php-sage/sage": "^1.7",
         "monolog/monolog": "^3.12",
 	"wikimedia/composer-merge-plugin": "^2.1",
-        "phpoffice/phpspreadsheet": "^5.10"
+        "phpoffice/phpspreadsheet": "^5.10",
+        "hflabs/dadata": "^24.4"
     },
     "extra": {
         "merge-plugin": {

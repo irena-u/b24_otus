@@ -14,16 +14,16 @@ Asset::getInstance()->addCss('//cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bo
 
 <h4 class="mb-3">Пояснительная записка</h4>
 <div>
-    Тут добавить описание того что и как было реализовано.
+    <ul>
+        <li>Создан инфоблок Заказчики со свойствами "Сумма, Заказчик ИНН, Заказчик, Вид работ"</li>
+        <li>Доступы для подключения к dadata сохранены в .settings_extra.php</li>
+        <li>Создано кастомное активити, которое по ИНН заказчика получает данный через сервис Dadata. Если компания не существует, то добавляет её в CRM.</li>
+        <li>При создании элемента инфоблока запускается БП, активити получает данные, полученные ID компаний записывает в элемент инфоблока в поле Заказчик</li>
+    </ul>
 </div>
 <br>
 <br>
 <hr>
-
-
-    <div style="color: red;font-style: italic;">
-        &darr;&darr;&darr; ссылки ниже заменить на свои &darr;&darr;&darr;
-    </div>
 
     <div class="card shadow-sm mt-4">
         <div class="card-header bg-success text-white">
@@ -32,7 +32,7 @@ Asset::getInstance()->addCss('//cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bo
         <ul class="list-group list-group-flush">
 
             <li class="list-group-item list-group-item-action">
-                <a href="#"
+                <a href="/services/lists/24/bp_edit/6/"
                    class="d-flex justify-content-between align-items-center">
                 <span>
                     Ссылка на БП
@@ -44,7 +44,7 @@ Asset::getInstance()->addCss('//cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bo
             </li>
 
             <li class="list-group-item list-group-item-action">
-                <a href="#"
+                <a href="/bitrix/admin/iblock_list_admin.php?IBLOCK_ID=24&type=lists&lang=ru&find_section_section=0"
                    class="d-flex justify-content-between align-items-center">
                 <span>
                     Ссылка на ИБ
@@ -68,24 +68,12 @@ Asset::getInstance()->addCss('//cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bo
             </li>
 
             <li class="list-group-item list-group-item-action">
-                <a href="#"
+                <a href="/bitrix/admin/fileman_file_view.php?path=%2Flocal%2Factivities%2Fcustom%2Fsearchbyinnactivity%2Fsearchbyinnactivity.php&site=s1&lang=ru"
                    class="d-flex justify-content-between align-items-center">
                 <span>
                     Ссылка на активити
                 </span>
                     <span class="badge bg-secondary">
-                    файл в админке
-                </span>
-                </a>
-            </li>
-
-            <li class="list-group-item list-group-item-action">
-                <a href="/bitrix/admin/fileman_file_view.php?path=/local/App/Debug/Log.php"
-                   class="d-flex justify-content-between align-items-center">
-                <span>
-                    Ссылки на просмотр кода основных файлов ДЗ (связь таблиц, ORM, классы  и т.д.)
-                </span>
-                    <span class="badge bg-warning">
                     файл в админке
                 </span>
                 </a>
