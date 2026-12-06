@@ -33,7 +33,7 @@ Asset::getInstance()->addCss('//cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bo
         <ul class="list-group list-group-flush">
 
             <li class="list-group-item list-group-item-action">
-                <a href="#"
+                <a href="/services/lists/25/view/0/?list_section_id="
                    class="d-flex justify-content-between align-items-center">
                 <span>
                     Ссылка на ИБ Заявки

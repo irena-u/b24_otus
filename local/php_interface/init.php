@@ -32,3 +32,6 @@ EventManager::getInstance()->addEventHandler(
     'OnIBlockPropertyBuildList',
     [\App\UserTypes\CIBlockPropertyServicesNote::class, 'GetUserTypeDescription']
 );
+
+//подключение обработчиков событий через фабрику
+require_once __DIR__ . '/events.php';
