@@ -81,6 +81,6 @@ $eventManager->addEventHandlerCompatible('crm', 'OnBeforeCrmDealDelete', functio
     }
 
     $handler = DealEventHandlerFactory::create((int)($fields['CATEGORY_ID'] ?? 0));
-    $handler?->onBeforeDelete($fields);
+    $handler?->onBeforeDelete($fields['ID']);
     return $id;
 });

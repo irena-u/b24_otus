@@ -1,6 +1,8 @@
 <?php
 
 use Bitrix\Main\EventManager;
+
+//define('REST_APAUTH_ALLOW_HTTP', true);
 // composer
 if (file_exists(__DIR__ . '/../../vendor/autoload.php'))
 {
