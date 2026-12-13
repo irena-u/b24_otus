@@ -54,7 +54,7 @@ $eventManager->addEventHandler('iblock', 'OnBeforeIBlockElementDelete', function
     }
 
     $handler = EventHandlerFactory::create($fields['IBLOCK_ID']);
-    $fields = $handler?->onBeforeDelete($fields);
+    $id = $handler?->onBeforeDelete($id);
     return $id;
 });
 

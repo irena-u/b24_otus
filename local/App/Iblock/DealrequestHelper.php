@@ -5,10 +5,12 @@ namespace App\Iblock;
 use App\Models\Lists\DealrequestPropertyValuesTable as DealrequestTable;
 use Bitrix\Iblock\Elements\ElementDealrequestTable;
 use Bitrix\Main\Loader;
+use App\Debug\Log;
 
 class DealrequestHelper
 {
-    public function __construct() {
+    public function __construct()
+    {
         if (!Loader::includeModule('iblock')) {
             return false;
         }
@@ -20,8 +22,9 @@ class DealrequestHelper
      * @param array $fields
      * @return void
      */
-    public function add(array $fields):void {
-        
+    public function add(array $fields): void
+    {
+
         $itemFields = [
             "NAME" => $fields['TITLE'],
             "DEAL_ID" => $fields['ID'],
@@ -38,7 +41,8 @@ class DealrequestHelper
      * @param int $dealId
      * @return int
      */
-    public function getElementByDealId(int $dealId):int {
+    public function getElementByDealId(int $dealId): int
+    {
         $elementId = 0;
         // найти элемент инфоблока
         $item = DealrequestTable::query()
@@ -58,12 +62,45 @@ class DealrequestHelper
     }
 
     /**
+     * Найти элемент по ID и получить его свойства
+     *
+     * @param int $id
+     * @return array
+     */
+    public function getElementById(int $id): array
+    {
+        $arResult = [];
+
+        // найти элемент инфоблока и его свойства
+        $item = DealrequestTable::query()
+            ->setSelect([
+                'ID' => 'ELEMENT.ID',
+                'NAME' => 'ELEMENT.NAME',
+                'DEAL_ID' => 'DEAL_ID',
+                'OPPORTUNITY' => 'OPPORTUNITY',
+                'ASSIGNED_BY_ID' => 'ASSIGNED_BY_ID',
+            ])
+            ->where('ID', $id)
+            ->setLimit(1)
+            ->exec();
+
+        if ($item) {
+            while ($arItem = $item->fetch()) {
+                $arResult = $arItem;
+                Log::addLog($arResult);
+            }
+        }
+        return $arResult;
+    }
+
+    /**
      * Обновить элемент инфоблока
      *
      * @param array $fields
      * @return void
      */
-    public function update(array $fields):void {
+    public function update(array $fields): void
+    {
 
         $elementId = $this->getElementByDealId($fields['ID']);
         if (!$elementId) {
@@ -91,7 +128,7 @@ class DealrequestHelper
             ->fetchObject();
 
         if ($element) {
-            
+
             $element->setName($fields['TITLE']);
             $result = $element->save();
 
@@ -102,7 +139,8 @@ class DealrequestHelper
     }
 
 
-    public function delete(int $id):void {
+    public function delete(int $id): void
+    {
         // найти элемент инфоблока по DEAL_ID
         $elementId = $this->getElementByDealId($id);
         if (!$elementId) {

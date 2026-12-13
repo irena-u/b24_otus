@@ -6,5 +6,5 @@ interface EventHandlerInterface
 {
     public function onAfterAdd(array $fields): array;
     public function onAfterUpdate(array $fields): array;
-    public function onBeforeDelete(array $fields): array;
+    public function onBeforeDelete(int $id): void;
 }
