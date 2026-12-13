@@ -14,17 +14,15 @@ Asset::getInstance()->addCss('//cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bo
 
 <h4 class="mb-3">Пояснительная записка</h4>
 <div>
-    Тут добавить описание того что и как было реализовано.
+    <ul>
+        <li>Создала фабрику событий для обработки сделок и инфоблоков</li>
+        <li>Написала обработчики для событий. Столкнулась с созданием дубля сделки, добавила проверку перед созданием</li>
+        <li>Написала вспомогательные методы для работы со сделками и инфоблоками</li>
+    </ul>
 </div>
 <br>
 <br>
 <hr>
-
-
-
-    <div style="color: red;font-style: italic;">
-        &darr;&darr;&darr; ссылки ниже заменить на свои &darr;&darr;&darr;
-    </div>
 
     <div class="card shadow-sm mt-4">
         <div class="card-header bg-success text-white">
@@ -57,10 +55,10 @@ Asset::getInstance()->addCss('//cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bo
             </li>
 
             <li class="list-group-item list-group-item-action">
-                <a href="/bitrix/admin/fileman_file_view.php?path=/local/App/Debug/Log.php"
+                <a href="/bitrix/admin/fileman_file_view.php?path=%2Flocal%2FApp%2FEvents%2FCrm%2FDeal%2FAllDealEventHandler.php&site=s1&lang=ru"
                    class="d-flex justify-content-between align-items-center">
                 <span>
-                    Файл с используемыми событиями Сделки: НАЗВАНИЕ_СОБЫТИЯ - ФУНКЦИЯ
+                    Файл с используемыми событиями Сделки: OnAfterCrmDealAdd - onAfterAdd, OnAfterCrmDealUpdate - onAfterUpdate, OnBeforeCrmDealDelete - onBeforeDelete
                 </span>
                     <span class="badge bg-warning">
                     файл в админке
@@ -69,10 +67,10 @@ Asset::getInstance()->addCss('//cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bo
             </li>
 
             <li class="list-group-item list-group-item-action">
-                <a href="/bitrix/admin/fileman_file_view.php?path=/local/App/Debug/Log.php"
+                <a href="/bitrix/admin/fileman_file_view.php?path=%2Flocal%2FApp%2FEvents%2FdealrequestEventHandler.php&site=s1&lang=ru"
                    class="d-flex justify-content-between align-items-center">
                 <span>
-                    Файл с используемыми событиями Заявки: НАЗВАНИЕ_СОБЫТИЯ - ФУНКЦИЯ
+                    Файл с используемыми событиями Заявки: OnAfterIblockElementAdd - onAfterAdd, OnAfterIblockElementUpdate - onAfterUpdate, OnBeforeIBlockElementDelete - onBeforeDelete
                 </span>
                     <span class="badge bg-warning">
                     файл в админке

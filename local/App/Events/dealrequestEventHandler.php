@@ -15,7 +15,7 @@ class dealrequestEventHandler implements EventHandlerInterface
             $item = new DealrequestHelper();
             $fieldsForDeal = $item->getElementById($fields['ID']);
 
-            //если сделка ещё не привязана к элементу (избежать повторного добавления сделки)
+            //если сделка ещё не привязана к элементу (чтобы избежать повторного добавления сделки)
             if (!array_key_exists('DEAL_ID',$fields['PROPERTY_VALUES'])) {
                 // создаём новую сделку
                 $crmItem = new DealHelper();
