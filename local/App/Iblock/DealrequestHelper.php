@@ -87,7 +87,6 @@ class DealrequestHelper
         if ($item) {
             while ($arItem = $item->fetch()) {
                 $arResult = $arItem;
-                Log::addLog($arResult);
             }
         }
         return $arResult;
