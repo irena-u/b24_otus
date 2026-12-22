@@ -3,8 +3,6 @@ require_once (__DIR__.'/crest.php');
 
 $result = CRest::installApp();
 
-// Привязываем обработчик события сразу при установке приложения (ONAPPINSTALL),
-// когда CRest::installApp() уже сохранил токены в settings.json
 if (
     !empty($result['install'])
     && ($_REQUEST['event'] ?? '') === 'ONAPPINSTALL'
