@@ -1,5 +1,5 @@
 <?php
-require_once(__DIR__ . '/src/crest.php');
+require_once(__DIR__ . '/crest.php');
 
 // Получаем ID дела
 $activityId = $_POST['data']['FIELDS']['ID'] ?? null;
