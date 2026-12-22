@@ -91,3 +91,5 @@
 *.tar.gz
 *.back
 *.log
+
+/local/local_apps/last_comminication_time/src/settings.php
