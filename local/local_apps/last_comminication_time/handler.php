@@ -1,5 +1,5 @@
 <?php
-require_once(__DIR__ . '/crest.php');
+require_once(__DIR__ . '/src/crest.php');
 
 // Проверка токена 
 $appToken = $_POST['application_token'] ?? '';
