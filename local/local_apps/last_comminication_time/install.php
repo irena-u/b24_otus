@@ -1,5 +1,5 @@
 <?php
-require_once(__DIR__ . '/crest.php');
+require_once(__DIR__ . '/src/crest.php');
 
 // Регистрация обработчика при установке приложения
 $result = CRest::call('event.bind', [
