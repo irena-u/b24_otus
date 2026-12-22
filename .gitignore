@@ -92,4 +92,4 @@
 *.back
 *.log
 
-/local/local_apps/last_communication_time/src/settings.php
+/local/local_apps/last_communication_time/settings.php
