@@ -28,7 +28,7 @@ if (!empty($activityResult['result'])) {
         $updateResult = CRest::call('crm.contact.update', [
             'id' => $contactId,
             'fields' => [
-                'UF_CRM_1796908118028' => $currentDateTime
+                'UF_CRM_1797932621' => $currentDateTime
             ]
         ]);
         CRest::setLog(['contactId' => $contactId, 'updateResult' => $updateResult], 'contactUpdate');
