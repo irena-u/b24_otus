@@ -9,6 +9,7 @@ if (!$activityId) {
 
 // Получаем данные дела
 $activityResult = CRest::call('crm.activity.get', ['id' => $activityId]);
+CRest::setLog(['activityId' => $activityId, 'activityResult' => $activityResult], 'activityGet');
 
 if (!empty($activityResult['result'])) {
     $ownerTypeId = $activityResult['result']['OWNER_TYPE_ID'];
@@ -24,11 +25,12 @@ if (!empty($activityResult['result'])) {
     if ($contactId) {
         $currentDateTime = date('Y-m-d\TH:i:sP');
 
-        CRest::call('crm.contact.update', [
+        $updateResult = CRest::call('crm.contact.update', [
             'id' => $contactId,
             'fields' => [
                 'UF_CRM_1796908118028' => $currentDateTime
             ]
         ]);
+        CRest::setLog(['contactId' => $contactId, 'updateResult' => $updateResult], 'contactUpdate');
     }
 }
