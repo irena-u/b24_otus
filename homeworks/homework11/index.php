@@ -14,16 +14,13 @@ Asset::getInstance()->addCss('//cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bo
 
 <h4 class="mb-3">Пояснительная записка</h4>
 <div>
-    Тут добавить описание того что и как было реализовано.
+    Создано локальное приложение с регистрацией события ONCRMACTIVITYADD для контакта.
+    <br> При добавлении дела в поле Дата и время последней коммуникации записывается текущее время.
 </div>
 <br>
 <br>
 <hr>
 
-
-    <div style="color: red;font-style: italic;">
-        &darr;&darr;&darr; ссылки ниже заменить на свои &darr;&darr;&darr;
-    </div>
 
     <div class="card shadow-sm mt-4">
         <div class="card-header bg-success text-white">
@@ -32,7 +29,7 @@ Asset::getInstance()->addCss('//cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bo
         <ul class="list-group list-group-flush">
 
             <li class="list-group-item list-group-item-action">
-                <a href="#"
+                <a href="/crm/contact/details/1/"
                    class="d-flex justify-content-between align-items-center">
                 <span>
                     Ссылка на карточку контакта для теста
@@ -44,7 +41,7 @@ Asset::getInstance()->addCss('//cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bo
             </li>
 
             <li class="list-group-item list-group-item-action">
-                <a href="#"
+                <a href="/devops/edit/application/1/"
                    class="d-flex justify-content-between align-items-center">
                 <span>
                     Ссылка на приложение
@@ -56,7 +53,7 @@ Asset::getInstance()->addCss('//cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bo
             </li>
 
             <li class="list-group-item list-group-item-action">
-                <a href="#"
+                <a href="/bitrix/admin/fileman_file_view.php?path=%2Flocal%2Flocal_apps%2Flast_communication_time%2Fhandler.php&site=s1&lang=ru"
                    class="d-flex justify-content-between align-items-center">
                 <span>
                     Ссылка на код приложения
@@ -68,10 +65,10 @@ Asset::getInstance()->addCss('//cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bo
             </li>
 
             <li class="list-group-item list-group-item-action">
-                <a href="/bitrix/admin/fileman_file_view.php?path=/local/App/Debug/Log.php"
+                <a href="/bitrix/admin/fileman_file_view.php?path=%2Flocal%2Flocal_apps%2Flast_communication_time%2Finstall.php&site=s1&lang=ru"
                    class="d-flex justify-content-between align-items-center">
                 <span>
-                    Ссылки на просмотр кода основных файлов ДЗ (связь таблиц, ORM, классы  и т.д.)
+                    инсталл для приложения
                 </span>
                     <span class="badge bg-warning">
                     файл в админке
