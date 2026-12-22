@@ -1,15 +1,6 @@
 <?php
 require_once(__DIR__ . '/src/crest.php');
 
-// Проверка токена 
-$appToken = $_POST['application_token'] ?? '';
-print_r($_POST['application_token']);
-// $myToken = 'local.6b2a1f10604a48.87919998';
-// if ($appToken !== $myToken) {
-//     http_response_code(403);
-//     die('Forbidden');
-// }
-
 // Получаем ID дела
 $activityId = $_POST['data']['FIELDS']['ID'] ?? null;
 if (!$activityId) {
